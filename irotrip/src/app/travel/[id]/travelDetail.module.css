@@ -1,0 +1,162 @@
+.pageContainer {
+    padding: 2rem 10%;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    color: #555;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: #000;
+}
+
+.contentWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.imageWrapper {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mainImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detailsContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin: 0 0 1rem 0;
+    line-height: 1.2;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    font-size: 1.1rem;
+}
+
+.infoLabel {
+    font-weight: 600;
+    color: #34495e;
+}
+
+.heartIcon{
+    color: #ff2121;
+}
+
+.infoValue {
+    color: #555;
+}
+
+.tagContainer {
+    margin-top: 1.5rem;
+}
+
+.tag {
+    display: inline-block;
+    margin: 0.25rem 0.5rem 0.25rem 0;
+    padding: 0.4rem 0.8rem;
+    background-color: #ecf0f1;
+    color: #34495e;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.notFoundContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 200px);
+    text-align: center;
+}
+
+.notFoundTitle {
+    font-size: 2rem;
+    color: #e74c3c;
+    margin-bottom: 1rem;
+}
+
+/* 반응형: 화면이 992px보다 작아지면 1열로 변경 */
+@media (max-width: 992px) {
+    .contentWrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* 리뷰 섹션 스타일 */
+.reviewsContainer {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+.reviewsTitle {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+}
+
+.reviewList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.reviewItem {
+    background-color: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #f0f2f5;
+}
+
+.reviewHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.reviewAuthor {
+    font-weight: 600;
+    color: #333;
+}
+
+.reviewRating {
+    color: #f59e0b; /* 별점 색상 (주황색 계열) */
+}
+
+.reviewComment {
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+}

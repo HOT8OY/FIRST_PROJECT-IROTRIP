@@ -1,0 +1,20 @@
+/* 🔹 가운데 지도 영역 */
+.MapBox {
+    margin: 0;
+    padding: 0;
+    width: 75%;
+    height: 100vh;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    /* 가로 중앙 */
+    align-items: center;
+    /* 세로 중앙 */
+}
+
+.Map {
+    width: 100%;
+    height: 100vh;
+    
+}

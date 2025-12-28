@@ -1,0 +1,51 @@
+.header {
+  width: 100%;
+  height: 116px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: white;
+}
+
+/* 로고 영역 */
+.logoArea {
+  display: flex;
+  align-items: center;
+}
+
+/* 오른쪽 메뉴 */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* 메뉴 텍스트 */
+.link {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #007acc;
+}
+
+/* 마이페이지 아이콘 */
+.mypageIcon {
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mypageIcon:hover {
+  transform: scale(1.05);
+}

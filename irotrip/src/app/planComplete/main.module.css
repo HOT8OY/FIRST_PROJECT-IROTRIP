@@ -1,0 +1,93 @@
+/* ------------------------------------------- */
+/* 0. 전체 페이지 컨테이너 설정 (수직 Flex) */
+/* ------------------------------------------- */
+/* h1과 div.main을 세로로 배치하고 화면 전체 높이를 차지합니다. */
+.container {
+  width: 100%;
+  /* globals.css에서 html, body 높이를 100%로 설정해야 100vh가 제대로 작동합니다. */
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  /* h1과 main을 세로로 나열 */
+  overflow: hidden;
+  /* 불필요한 스크롤 방지 */
+
+}
+
+/* ------------------------------------------- */
+/* 0. 제목 (h1) 스타일 */
+/* ------------------------------------------- */
+.title {
+  padding: 10px 20px;
+  margin: 0;
+  /* 기본 마진 초기화 */
+  font-size: 1.2rem;
+  font-weight: 600;
+  background-color: #f8f9fa;
+  /* 밝은 회색 배경 */
+  color: #333;
+  flex-shrink: 0;
+  /* 높이 고정 */
+  border-bottom: 1px solid #e9ecef;
+  /* 제목 아래 구분선 */
+}
+
+
+/* ------------------------------------------- */
+/* 1. 메인 콘텐츠 영역 (main) 설정 (수평 Flex) */
+/* ------------------------------------------- */
+/* h1 아래 남은 공간을 모두 채우고, 자식 요소들을 가로로 배치합니다. */
+.main {
+  flex-grow: 1;
+  /* 남은 수직 공간을 모두 채웁니다. (핵심!) */
+
+  display: flex;
+  flex-direction: row;
+  /* Sidebar, SidebarDetail, MapPlaceHolder를 가로로 나열 */
+  width: 100%;
+  height: 100%;
+  align-items: stretch;
+  /* 자식 요소의 높이를 main 컨테이너 높이에 맞게 늘립니다. */
+}
+
+/* ------------------------------------------- */
+/* 2. 자식 요소 설정: Sidebar (25% 고정) */
+/* ------------------------------------------- */
+.main> :nth-child(1) {
+  flex: 0 0 25%;
+  /* 25% 고정 */
+  background-color: #ffffff;
+  border-left: 1px solid #e9ecef;
+  border-right: 1px solid #e9ecef;
+  overflow-y: hidden;
+}
+
+/* ------------------------------------------- */
+/* 4. 자식 요소 설정: MapPlaceHolder (나머지 공간 채우기) */
+/* ------------------------------------------- */
+/* MapPlaceHolder가 항상 남은 공간을 모두 차지하도록 설정 */
+/* .main > :nth-child(3)와 같은 명시적 순서 대신 클래스를 사용하는 것이 좋습니다. */
+.mapPlaceHolder {
+  width: 100%;
+  flex: 1 1 0%;
+  background-color: #f8f9fa;
+  overflow-y: hidden;
+  /* ❌ overflow-y: auto; 제거 또는 hidden으로 변경 */
+
+}
+
+
+/* ------------------------------------------- */
+/* 3. SidebarDetail이 열렸을 때 (25% 비율 할당) */
+/* ------------------------------------------- */
+/* SidebarDetail이 렌더링될 때만 flex 설정을 덮어씁니다. */
+.sidebarDetailOpen {
+  flex: 0 0 25%;
+  /* 25% 고정 */
+  background-color: #ffffff;
+  border-left: 1px solid #e9ecef;
+  border-right: 1px solid #e9ecef;
+  overflow-y: hidden;
+  /* ❌ overflow-y: auto; 제거 또는 hidden으로 변경 */
+}

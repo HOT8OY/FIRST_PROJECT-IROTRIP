@@ -1,0 +1,96 @@
+.pageContainer {
+    padding: 2rem 5%;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #eee;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    font-weight: bold;
+    margin: 0;
+}
+
+.searchLink {
+    text-decoration: none;
+    color: #3498db;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.searchLink:hover {
+    color: #2980b9;
+}
+
+.loadingContainer,
+.errorContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-size: 1.5rem;
+    color: #e74c3c;
+}
+
+.contentWrapper {
+    display: flex;
+    width: 100%;
+    align-items: flex-start; /* sticky가 동작하도록 flex 시작점 정렬 */
+    gap: 2rem;
+}
+
+.fixedContainer {
+    flex: 0 0 40%; /* 너비 고정 */
+    position: sticky;
+    top: 20%; /* 헤더 높이(116px) + 약간의 여백 */
+}
+
+.flexContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 2rem 0 1rem;
+}
+
+.pageBtn {
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background-color: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-size: 1rem;
+}
+
+.pageBtn:hover {
+  color: #374151;
+}
+
+.pageBtn.active {
+  background-color: #1e40af;
+  color: white;
+  border-radius: 0.25rem;
+}

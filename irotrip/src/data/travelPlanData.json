@@ -1,0 +1,195 @@
+{
+  "tripSummary": {
+    "status": "비공개",
+    "recommendCount": 7,
+    "userNick": "두번째고향",
+    "likeCount": 0,
+    "joinCount": 0,
+    "startDate": "10월 18일(토)",
+    "endDate": "10월 19일(일)",
+    "location": "제주도",
+    "guestCount": 2,
+    "totalDistance": "42km",
+    "hashtags": [
+      "우정여행",
+      "먹거리",
+      "바다"
+    ]
+  },
+  "travelData": {
+    "DAY1": [
+      {
+        "id": 101,
+        "index": 1,
+        "category": "관광지",
+        "name": "카멜리아힐",
+        "description": "향기로운 동백나무가 가득한 수목원",
+        "address": "제주특별자치시 서귀포시 안덕면 병악로 166",
+        "image": "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=400&h=300&fit=crop",
+        "time": "09:00 - 18:00",
+        "phone": "064-792-0088",
+        "likes": 234,
+        "lat": 33.2495,
+        "lng": 126.4081
+      },
+      {
+        "id": 1,
+        "index": 2,
+        "category": "관광지",
+        "name": "서귀포 매일 올레시장",
+        "description": "제주에서 소박한 일상을 만날 수 있는 곳",
+        "address": "제주특별자치시 서귀포시 서귀동 340",
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit:crop",
+        "time": "08:00 - 21:00",
+        "phone": "064-762-1949",
+        "likes": 567,
+        "lat": 33.2495,
+        "lng": 126.4081
+      },
+      {
+        "id": 3,
+        "index": 3,
+        "category": "관광지",
+        "name": "김녕해수욕장",
+        "description": "넓적한 백사장과 하이 투명 바다가 만들어 내는 천국",
+        "address": "제주특별자치시 서귀포시 서귀동 340",
+        "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit:crop",
+        "time": "10:00 - 19:00",
+        "phone": "064-728-3948",
+        "likes": 423,
+        "lat": 33.2495,
+        "lng": 126.4081
+      },
+      {
+        "id": 4,
+        "index": 4,
+        "category": "관광지",
+        "name": "황두암",
+        "description": "붉이 포슬어라 소감 소로는 형상이 쁘의 걸유",
+        "address": "제주특별자치시 제주시 한경면로 15 (생리모리)",
+        "image": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=400&h=300&fit:crop",
+        "time": "24시간",
+        "phone": "064-796-2940",
+        "likes": 789,
+        "lat": 33.2495,
+        "lng": 126.4081
+      }
+    ],
+    "DAY2": [
+      {
+        "id": "105",
+        "index": 5,
+        "name": "성산일출봉",
+        "location": "제주 서귀포",
+        "address": "제주특별자치도 서귀포시 성산읍 일출로 284-12",
+        "description": "유네스코 세계자연유산이자 제주를 대표하는 관광지. 수성화산 활동으로 만들어진 거대한 분화구가 특징입니다. 일출 명소로 유명합니다.",
+        "tags": [
+          "유네스코",
+          "일출",
+          "등산",
+          "자연경관"
+        ],
+        "image": "https://images.unsplash.com/photo-1629853920703-a265691d1797?w=400&h=300&fit=crop",
+        "category": "자연/유적",
+        "like": 950,
+        "parking": "주차 가능",
+        "time": "07:00 ~ 20:00 (입장 마감 상이)",
+        "phone": "064-710-7923",
+        "lat": 33.4624,
+        "lng": 126.9388,
+        "reviews": [
+          {
+            "id": 1,
+            "user": "새벽러",
+            "date": "2025-05-01",
+            "content": "일출을 보기 위해 새벽에 올랐는데, 정말 잊을 수 없는 장관이었습니다.",
+            "avatar": "👤"
+          },
+          {
+            "id": 2,
+            "user": "풍경꾼",
+            "date": "2025-04-25",
+            "content": "정상까지 오르는 길이 잘 정비되어 있고, 경치가 시원하게 펼쳐집니다.",
+            "avatar": "👤"
+          }
+        ]
+      },
+      {
+        "id": "106",
+        "index": 6,
+        "name": "만장굴",
+        "location": "제주 제주시",
+        "address": "제주특별자치도 제주시 구좌읍 만장굴길 182",
+        "description": "세계에서 가장 긴 용암동굴 중 하나로, 거문오름 용암동굴계의 대표적인 동굴입니다. 신비로운 동굴 내부를 탐험할 수 있습니다.",
+        "tags": [
+          "용암동굴",
+          "자연유산",
+          "동굴탐험",
+          "시원함"
+        ],
+        "image": "https://images.unsplash.com/photo-1597816045000-843b0d2382e7?w=400&h=300&fit=crop",
+        "category": "자연/유적",
+        "like": 510,
+        "parking": "주차 가능",
+        "time": "09:00 ~ 18:00 (매월 첫째 수요일 휴관)",
+        "phone": "064-710-7903",
+        "lat": 33.5285,
+        "lng": 126.7583,
+        "reviews": [
+          {
+            "id": 1,
+            "user": "탐험가",
+            "date": "2025-05-05",
+            "content": "동굴 속은 정말 시원해서 여름에 피서하기 좋았습니다. 신비로운 분위기예요.",
+            "avatar": "👤"
+          },
+          {
+            "id": 2,
+            "user": "자연인",
+            "date": "2025-04-20",
+            "content": "오래된 용암의 흔적을 그대로 볼 수 있어서 교육적으로도 좋았습니다.",
+            "avatar": "👤"
+          }
+        ]
+      },
+      {
+        "id": "107",
+        "index": 7,
+        "name": "용두암",
+        "location": "제주 제주시",
+        "address": "제주특별자치도 제주시 용담로 13",
+        "description": "바닷가에 용이 머리를 들고 승천하는 듯한 모습을 하고 있는 기암괴석입니다. 제주 국제공항과 가까워 접근성이 좋습니다.",
+        "tags": [
+          "바다",
+          "기암괴석",
+          "포토존",
+          "간단관광"
+        ],
+        "image": "https://images.unsplash.com/photo-1596773281223-95655c65f0a7?w=400&h=300&fit=crop",
+        "category": "관광지",
+        "like": 405,
+        "parking": "주차 가능",
+        "time": "상시",
+        "phone": "064-728-3918",
+        "lat": 33.5165,
+        "lng": 126.5168,
+        "reviews": [
+          {
+            "id": 1,
+            "user": "공항지박령",
+            "date": "2025-04-15",
+            "content": "제주 도착 후나 출발 전에 잠시 들리기 좋은 곳. 용 모양이 신기합니다.",
+            "avatar": "👤"
+          },
+          {
+            "id": 2,
+            "user": "여행스냅",
+            "date": "2025-03-30",
+            "content": "해질 녘 방문하면 사진이 정말 멋지게 나옵니다.",
+            "avatar": "👤"
+          }
+        ]
+      }
+    ]
+  }
+}

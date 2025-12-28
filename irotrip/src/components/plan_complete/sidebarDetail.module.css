@@ -1,0 +1,205 @@
+/* sidebarDetail.module.css (핵심 스타일) */
+
+/* ------------------------------------------- */
+/* A. 최상위 컨테이너 (Flex Column) */
+/* ------------------------------------------- */
+.sidebarDetailContainer {
+    display: flex;
+    flex-direction: column;
+    /* PlanComplete의 25% 높이 꽉 채움 */
+    height: 100vh;
+    /* 부모(sidebarDetailOpen)의 25% 너비를 꽉 채우도록 설정 */
+    box-sizing: border-box;
+    /* padding이 너비에 포함되도록 설정 (권장) */
+    /* 필요하다면 padding을 추가 */
+    background-color: #ffffff;
+
+}
+
+/* ------------------------------------------- */
+/* B. 고정되는 상단 섹션 (.topSection) */
+/* ------------------------------------------- */
+.topSection {
+    flex-shrink: 0;
+    /* 💡 높이 고정 */
+    position: relative;
+    /* 닫기 버튼 기준 */
+    padding-bottom: 0;
+    /* 내용물에 따라 조정 */
+}
+
+.imageWrapper {
+    width: 100%;
+    height: 180px;
+    /* 이미지 높이 고정 */
+    overflow: hidden;
+}
+
+.mainImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.closeButton {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: white;
+    /* 투명 배경 대신 흰색 배경으로 테두리 */
+    border: 1px solid #ccc;
+    border-radius: 20%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    color: #333;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 이미지 아래 내용물 Wrapper */
+.contentWrapper {
+    padding: 15px 20px;
+    padding-top: 15px;
+    /* 카테고리 뱃지를 이미지와 겹치게 할 경우 조정 */
+}
+
+.categoryBadge {
+    /* 김녕해수욕장 사진의 파란색 뱃지 스타일 */
+    display: inline-block;
+    background-color: #4a90e2;
+    /* 파란색 */
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.detailTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.address {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* 정보 아이콘 (Flex로 가로 정렬) */
+.infoIcons {
+    display: flex;
+    flex-wrap: wrap;
+    /* 내용이 많으면 줄바꿈 */
+    gap: 15px 25px;
+    /* 행 간격, 열 간격 */
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.infoItem img {
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+}
+
+.heartCount {
+    color: #e03f3f;
+    font-weight: 600;
+}
+
+/* 해시태그 */
+.tagSection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.tagButton {
+    background-color: #e1f0ff;
+    /* 하늘색 배경 */
+    color: #4a90e2;
+    /* 파란색 텍스트 */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.divider {
+    border-top: 1px solid #eee;
+    margin: 10px 0;
+}
+
+/* ------------------------------------------- */
+/* C. 스크롤되는 리뷰 섹션 (.reviewScrollArea) */
+/* ------------------------------------------- */
+.reviewScrollArea {
+    flex-grow: 1;
+    /* ✅ 남은 공간 모두 차지 (유지) */
+    overflow-y: auto;
+    /* 💡 수정: 스크롤이 되도록 'auto'로 변경 */
+    padding: 0 20px 20px 20px;
+    /* 좌우 패딩 (유지) */
+    
+}
+
+.reviewTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 15px 0;
+    margin: 0;
+}
+
+/* 개별 리뷰 아이템 */
+.reviewItem {
+    display: flex;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.userAvatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.reviewContent {
+    flex-grow: 1;
+}
+
+.reviewText {
+    margin: 0 0 5px 0;
+    font-size: 0.95rem;
+}
+
+.userInfo {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.notificationIcon {
+    font-size: 1.2rem;
+    color: #ffc107;
+    /* 종 모양 아이콘 색상 (예시) */
+    cursor: pointer;
+}

@@ -1,0 +1,76 @@
+.footer {
+  width: 100%;
+  height: 216px;
+  background-color: #ddf0ff;
+  position: static;
+  bottom: 0;
+  left: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 80px;
+  z-index: 999;
+  border-top: 1px solid #cde3f8;
+  overflow: hidden; /* 로고가 삐져나와도 깨끗하게 보이게 */
+}
+
+/* 상단: 로고를 띄우고 텍스트는 그대로 */
+.topSection {
+  position: relative; /* 로고 기준점 */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  
+}
+
+/* 로고를 띄움 */
+.logoArea {
+  position: absolute; /* ✅ 부모(topSection) 기준으로 띄움 */
+  top: -50px;         /* 살짝 위로 띄우기 */
+  left: -38.5;
+}
+
+.logoImg {
+  width: 224px;
+  height: 149px;
+  object-fit: contain;
+}
+
+/* 텍스트 */
+.centerTextArea {
+  display: flex;
+  flex-direction: column;
+  color: #333;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 55px; /* ✅ 로고가 겹치지 않게 약간 아래로 내려줌 */
+}
+
+.centerTextArea p {
+    margin : 0;
+    padding : 0;
+}
+
+
+
+/* 하단 영역 */
+.bottomSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #555;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.leftText p,
+.rightText p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.rightText {
+  text-align: right;
+}

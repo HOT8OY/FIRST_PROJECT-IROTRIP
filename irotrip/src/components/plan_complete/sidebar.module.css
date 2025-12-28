@@ -1,0 +1,390 @@
+/* Sidebar.css */
+
+/* Sidebar 컴포넌트를 감싸는 최상위 요소 CSS */
+.sidebarContainer {
+    /* 상위 .main 컨테이너로부터 100% 높이를 받기 때문에 이 설정을 재확인합니다. */
+    display: flex;
+    flex-direction: column;
+    /* ✅ 수직으로 배치하여 높이를 나눕니다. */
+    height: 100%;
+    /* ✅ 부모의 높이를 꽉 채웁니다. */
+
+}
+
+/* 짝수 항목 스타일 */
+.list-item-even {
+    background-color: #f0faff;
+}
+
+/* 홀수 항목 스타일 */
+.list-item-odd {
+    background-color: #fff;
+}
+
+.item-title {
+    font-weight: bold;
+}
+
+.item-detail {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/*여행 정보 박스 컴포넌트*/
+/* TripInfo.module.css */
+
+/* 전체 영역 스타일 (이미지의 배경색) */
+.infoWrapper {
+    background-color: #a8d7e7;
+    /* 이미지의 하늘색 배경 */
+    padding: 20px;
+    font-family: 'Pretendard', sans-serif;
+    /* 예시 글꼴 */
+    flex-shrink: 0;
+    /* ✅ 이 영역도 높이를 고정해야 합니다. */
+}
+
+/* -------------------- 헤더 영역 (제목 + 비공개 버튼) -------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    /* 매우 굵게 */
+    color: #333;
+    margin: 0;
+}
+
+.privateButton {
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    color: #333;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+/* -------------------- 요약/좋아요 섹션 -------------------- */
+.summary {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.recommendText {
+    font-size: 0.9rem;
+    color: #444;
+    margin: 0 0 10px 0;
+}
+
+.likeShareBox {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* 좋아요 정보와 공유 아이콘 사이 간격 */
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.likeInfo {
+    /* "0 | 0명 참여" 텍스트 스타일 */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.heartIcon {
+    font-size: 1.1rem;
+}
+
+.shareIcon {
+    /* 공유 아이콘 스타일 (실제 아이콘 사용 권장) */
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* -------------------- 흰색 카드 영역 -------------------- */
+.mainCard {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- 날짜 섹션 ----- */
+.dateSection {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.dateBox {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-basis: 45%;
+    /* 양쪽으로 균등하게 배치 */
+}
+
+.dateLabel {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.dateValue {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.dateSeparator {
+    width: 1px;
+    background-color: #ddd;
+    margin: 0 10px;
+}
+
+
+/* ----- 추가 정보 섹션 (여행지, 게스트, 총거리) ----- */
+.detailsSection {
+    display: flex;
+    flex-wrap: wrap;
+    /* 작은 화면에서 줄바꿈 대비 */
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.detailItem {
+    display: flex;
+    flex-basis: 32%;
+    /* 3개 항목 균등 배치 */
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.detailLabel {
+    color: #6c757d;
+    font-weight: 500;
+    width: 60px;
+    /* 라벨 너비 고정 */
+    flex-shrink: 0;
+}
+
+.detailValue {
+    font-weight: bold;
+    color: #333;
+    padding-left: 5px;
+}
+
+/* ----- 해시태그 섹션 ----- */
+.tagSection {
+    display: flex;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #007bff;
+    /* 파란색 배경 */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.tag:hover {
+    background-color: #0056b3;
+}
+
+/*DAY 네비게이션 */
+.dayTabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    flex-shrink: 0;
+    /* ✅ 높이 고정 명시 */
+}
+
+.dayTabs span {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.dayActive {
+    color: #007bff;
+    /* 활성화된 탭 색상 (이미지의 파란색) */
+}
+
+.separator {
+    color: #ddd;
+    /* 구분자 색상을 약간 흐리게 */
+    margin: 0 5px;
+}
+
+.editButton {
+    background: none;
+    border: none;
+    color: #007bff;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: 500;
+    margin: 15px;
+}
+
+/* tripBox: 여행지 계획 컴포넌트 */
+/* 전체 항목을 감싸는 박스 (순번, 내용, 아이콘을 포함하는 Flex container) */
+
+.listWrapper {
+    display: flex;
+    flex-direction: column;
+
+    /* ❌ flex-grow: 1; 제거 */
+    /* ✅ 상위 .sidebarContainer의 높이(100%)에서 상단 고정 영역 높이를 뺍니다. */
+    height: calc(100% - 271px);
+    /* 예: height: calc(100% - 320px); */
+
+    overflow-y: auto;
+    /* 스크롤 활성화 */
+    overflow-x: hidden;
+}
+
+.tripItemBox {
+    display: flex;
+    align-items: flex-start;
+    /* 항목 시작점에 정렬 */
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    gap: 15px;
+    /* 순번과 내용 사이 간격 */
+    align-items: center;
+}
+
+/* 1. 순번 스타일 */
+.number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    width: 30px;
+    /* 순번 영역 너비 고정 */
+    text-align: center;
+    padding-top: 5px;
+    /* 이미지와 정렬 맞추기 */
+    align-items: center;
+    /* ✨ 이것으로 변경 */
+
+}
+
+/* 2. 주 내용 컨테이너 (이미지+텍스트, 아이콘을 포함하는 Flex container) */
+.tripItemContent {
+    flex-grow: 1;
+    /* 남은 공간을 모두 차지 */
+    display: flex;
+    justify-content: space-between;
+    /* 사진+텍스트와 아이콘을 양쪽 끝으로 분리 */
+    align-items: flex-start;
+}
+
+/* 2-1. 사진 및 텍스트를 감싸는 컨테이너 (Flex container) */
+.imageAndText {
+    display: flex;
+    gap: 15px;
+    /* 사진과 텍스트 사이 간격 */
+    flex-grow: 1;
+    align-items: center;
+    /* ✨ 이것으로 변경 */
+}
+
+/* 사진 영역 */
+.imageWrapper {
+    /* 이미지 높이와 너비를 고정하여 정사각형 또는 원하는 비율로 설정 */
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    /* 이미지가 박스를 벗어나지 않도록 숨김 */
+    border-radius: 8px;
+    flex-shrink: 0;
+    /* 공간 부족해도 줄어들지 않도록 설정 */
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* 이미지가 잘리더라도 영역을 채우도록 설정 */
+}
+
+/* 텍스트 영역 */
+.textContainer {
+    display: flex;
+    flex-direction: column;
+    /* ❌ width: 70%; 제거됨 */
+    width: auto;
+    /* 텍스트 내용에 맞춰 유연하게 너비 확보 */
+
+    /* 💡 필요한 경우, 텍스트가 너무 길어지는 것을 방지하기 위해 최대 너비를 지정할 수 있습니다. */
+    /* max-width: 250px; */
+
+    /* 텍스트 줄 간격 조정이 필요하면 여기에 추가 */
+}
+
+.categoryBadge {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #007bff;
+    /* 파란색으로 설정 */
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    
+    /* 💡 최종 해결: 텍스트 내용의 최대 크기만큼만 너비 확보를 강제합니다. */
+    width: max-content; 
+    
+    /* ❌ 제거: text-align: center; (너비가 내용물과 같을 경우 필요 없음) */
+    /* text-align: center; 이 속성이 부모 컨테이너의 flex 정렬과 충돌하여 예상치 못한 너비 확장을 유발할 수 있습니다. */
+}
+.title {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 4px;
+}
+
+.address {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* 2-2. 아이콘 영역 */
+.iconWrapper {
+    flex-shrink: 0;
+    /* 공간 부족해도 줄어들지 않도록 설정 */
+    padding-right: 20px;
+    /* 내용과의 간격 확보 */
+    padding-top: 8%;
+}
+
+.saveIcon {
+    font-size: 1.5rem;
+    color: #6c757d;
+    /* 아이콘 색상 조정 */
+    cursor: pointer;
+}
